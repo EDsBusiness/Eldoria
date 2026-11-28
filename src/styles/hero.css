@@ -1,0 +1,43 @@
+#hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:150px 0 130px}
+.h-bg{position:absolute;inset:-6%;background:url('/assets/images/background1.png') center/cover;will-change:transform}
+.h-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.h-bg video::-webkit-media-controls,.h-bg video::-webkit-media-controls-enclosure,.h-bg video::-webkit-media-controls-panel,.h-bg video::-webkit-media-controls-overlay-play-button,.h-bg video::-webkit-media-controls-start-playback-button{display:none!important;opacity:0!important;pointer-events:none!important;-webkit-appearance:none}
+.h-shade{position:absolute;inset:0;background:radial-gradient(80% 60% at 15% 0,rgba(43,91,255,.45),transparent 60%),linear-gradient(180deg,rgba(4,9,22,.75),rgba(4,9,22,.55) 50%,var(--ink) 100%)}
+.h-in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:9px 18px 9px 12px;border-radius:100px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);font-size:13px;font-weight:600;color:var(--mist);backdrop-filter:blur(12px)}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px 3px rgba(98,230,255,.7);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.h-title{font-size:clamp(56px,8.6vw,124px);line-height:.92;font-weight:800;margin:26px 0}
+.ln{display:block;overflow:hidden;padding:0 0 .1em}
+.ln span{display:block;transform:translateY(112%) rotate(3deg);transform-origin:0 100%;transition:transform 1.3s var(--out)}
+.go .ln span{transform:none}
+.go .ln:nth-child(2) span{transition-delay:.14s}
+.ln.g span{background:linear-gradient(100deg,#fff 5%,var(--cyan) 45%,var(--sky) 65%,#fff 95%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.h-copy{max-width:500px;font-size:18px;line-height:1.7;color:var(--mist)}
+.h-cta{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
+.h-copy,.h-cta,.tag{opacity:0;translate:0 24px;transition:opacity 1.2s var(--out) .55s,translate 1.2s var(--out) .55s}
+.go .h-copy,.go .h-cta,.go .tag{opacity:1;translate:0 0}
+
+.stage{position:relative;height:540px;perspective:1200px}
+.sc3{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));will-change:transform}
+.hc{position:absolute;left:50%;top:50%;width:300px;height:340px;margin:-170px 0 0 -150px;display:grid;place-items:center;--r:36px}
+.hc img{width:300px;height:300px;max-width:100%;object-fit:contain;filter:drop-shadow(0 30px 34px rgba(8,25,140,.75)) drop-shadow(0 0 40px rgba(43,91,255,.6));animation:float 6s ease-in-out infinite}
+.hc .cap{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-family:'Bricolage Grotesque';font-weight:700;font-size:18px}
+.chip{position:absolute;padding:16px 18px;--r:20px;font-size:13px;font-weight:600}
+.chip small{display:block;color:var(--mute);font-size:12px;font-weight:600;margin-bottom:8px}
+.c-bt{right:0;top:30px;width:230px}
+.c-sv{left:0;bottom:50px;width:200px;display:flex;align-items:center;gap:12px}
+.c-sv i{width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px 3px rgba(98,230,255,.7);animation:pulse 1.8s infinite}
+.hp{display:flex;align-items:center;gap:10px;margin-top:8px}
+.hp span{width:26px;color:var(--mist);font-size:11px}
+.hp b{flex:1;height:7px;border-radius:8px;background:rgba(255,255,255,.14);overflow:hidden}
+.hp b::after{content:'';display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#3dd68c,#a8f06a);animation:hit1 5s var(--out) infinite}
+.hp.e b::after{background:linear-gradient(90deg,#ff7a59,#ffb85c);animation:hit2 5s var(--out) infinite}
+@keyframes hit1{0%,18%{width:100%}28%,52%{width:78%}62%,100%{width:78%}}
+@keyframes hit2{0%,8%{width:100%}18%,40%{width:62%}50%,72%{width:34%}82%,100%{width:34%}}
+.ticker{position:absolute;left:0;right:0;bottom:0;z-index:4;border-block:1px solid rgba(255,255,255,.1);background:rgba(4,9,22,.6);backdrop-filter:blur(14px);overflow:hidden;padding:18px 0}
+.tk{display:flex;width:max-content;animation:tick 34s linear infinite;font-family:'Bricolage Grotesque';font-size:22px;font-weight:700;color:var(--mist)}
+.tk span{display:flex;align-items:center;gap:48px;padding-right:48px;white-space:nowrap}
+.tk svg{width:16px;height:16px;color:var(--cyan)}
+@keyframes tick{to{transform:translateX(-50%)}}

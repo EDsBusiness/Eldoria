@@ -1,0 +1,7 @@
+footer{position:relative;z-index:2;padding:64px 0 34px;border-top:1px solid rgba(255,255,255,.08);background:rgba(4,9,22,.6);backdrop-filter:blur(14px)}
+.ft{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.08)}
+.fl{display:flex;gap:30px;flex-wrap:wrap}
+.fl a{font-size:14px;color:var(--mute);transition:color .3s}
+.fl a:hover{color:#fff}
+.fb{padding-top:26px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--mute)}
+.fb .d{max-width:520px;opacity:.75}

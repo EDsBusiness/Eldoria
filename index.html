@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeramon Studio</title>
+<meta name="description" content="Zeramon Adventures is a creature capture game built for Roblox. Explore regions, capture wild Zeramons, and fight real-time battles.">
+<meta name="theme-color" content="#040916">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zeramon Studio">
+<meta property="og:description" content="Capture wild Zeramons, explore regions and fight real-time battles in Zeramon Adventures.">
+<meta property="og:image" content="https://zeramonstudios.github.io/website/assets/images/zeramon-logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="/assets/images/zeramon-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="loader">
+  <div class="l-fx" id="lfx"></div>
+  <div class="l-core">
+    <div class="l-emblem">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <defs><linearGradient id="lgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B5BFF"/><stop offset="1" stop-color="#62E6FF"/></linearGradient></defs>
+        <circle class="l-dash l-spin1" cx="100" cy="100" r="98"/>
+        <circle class="l-dash2 l-spin2" cx="100" cy="100" r="76"/>
+        <circle class="l-track" cx="100" cy="100" r="88"/>
+        <circle class="l-prog" id="lring" cx="100" cy="100" r="88"/>
+      </svg>
+      <img src="/assets/images/zeramonstudio-logo.png" alt="Zeramon Studio">
+    </div>
+    <div class="l-title">Zeramon Studio</div>
+    <div class="l-pct"><span id="lpct">0</span><small>%</small></div>
+    <div class="l-msg"><span id="lmsg">Waking up the wild Zeramons</span></div>
+  </div>
+</div>
+
+<div id="app"></div>
+<noscript>Please enable JavaScript to view this website.</noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
